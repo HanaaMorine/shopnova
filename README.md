@@ -95,6 +95,7 @@ Le détail de tous les cas est dans [`notes_evaluation.md`](notes_evaluation.md)
 - **Streamlit** (interface)
 - **Docker** + **docker-compose** (conteneurisation)
 - **RAGAS** (évaluation du RAG)
+- - **pytest** + **GitHub Actions** (tests automatiques et intégration continue)
 
 ---
 
