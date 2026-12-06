@@ -186,8 +186,9 @@ python tests/evaluation_ragas.py
 - [x] Évaluation RAGAS (score de départ)
 - [x] API FastAPI + Pydantic, interface reliée à l'API
 - [x] Docker + docker-compose (API et interface)
-- [ ] Tests `pytest` (outils, règles métier, API)
-- [ ] GitHub Actions (tests automatiques à chaque push)
+- [x] Tests `pytest` (outils et garde-fous)
+- [x] GitHub Actions (tests et construction de l'image Docker à chaque push)
+- [ ] Tests `pytest` de l'API
 - [ ] Outils branchés sur SQLite (les retours sont actuellement gardés en mémoire)
 - [ ] Évaluation plus large : 15 à 30 cas, choix des outils, plusieurs exécutions, comparaison avant/après
 - [ ] Logs des appels d'outils
